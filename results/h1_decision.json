@@ -1,0 +1,14 @@
+[
+  {
+    "model": "Random Forest",
+    "mean_reduction": 0.0427695676686675,
+    "ci_above_zero_all_seeds": false,
+    "H1_supported": false
+  },
+  {
+    "model": "Gradient Boosting",
+    "mean_reduction": 0.03960440256756703,
+    "ci_above_zero_all_seeds": false,
+    "H1_supported": false
+  }
+]

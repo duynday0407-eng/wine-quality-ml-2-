@@ -1,0 +1,6 @@
+{
+  "best_model": "Random Forest",
+  "seed": 42,
+  "exact": 0.6029411764705882,
+  "within_1": 0.9742647058823529
+}
